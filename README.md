@@ -39,16 +39,16 @@ Before you begin, ensure you have the following:
 
 ### 1. Clone the Repository
 
-\`\`\`bash
+```bash
 git clone <your-repo-url>
 cd email-classifier
-\`\`\`
+```
 
 ### 2. Install Dependencies
 
-\`\`\`bash
+```bash
 npm install
-\`\`\`
+```
 
 ### 3. Google Cloud Setup
 
@@ -92,13 +92,13 @@ npm install
 
 Create a `.env.local` file in the root directory:
 
-\`\`\`bash
+```bash
 cp .env.example .env.local
-\`\`\`
+```
 
 Edit `.env.local` with your credentials:
 
-\`\`\`env
+```env
 # Google OAuth Configuration
 GOOGLE_CLIENT_ID=your_google_client_id_here
 GOOGLE_CLIENT_SECRET=your_google_client_secret_here
@@ -106,13 +106,13 @@ GOOGLE_CLIENT_SECRET=your_google_client_secret_here
 # NextAuth Configuration
 NEXTAUTH_URL=http://localhost:3000
 NEXTAUTH_SECRET=your_nextauth_secret_here
-\`\`\`
+```
 
 To generate a `NEXTAUTH_SECRET`, run:
 
-\`\`\`bash
+```bash
 openssl rand -base64 32
-\`\`\`
+```
 
 ### 5. OpenAI API Key
 
@@ -124,9 +124,9 @@ Users will enter their OpenAI API key in the application. To get an API key:
 
 ### 6. Run the Application
 
-\`\`\`bash
+```bash
 npm run dev
-\`\`\`
+```
 
 The application will be available at [http://localhost:3000](http://localhost:3000)
 
@@ -139,8 +139,7 @@ The application will be available at [http://localhost:3000](http://localhost:30
 5. **Refresh**: Click "Classify Emails" again to refresh and re-classify
 
 ## Project Structure
-
-\`\`\`
+```
 email-classifier/
 ├── app/
 │   ├── api/
@@ -166,7 +165,7 @@ email-classifier/
 ├── tsconfig.json                     # TypeScript configuration
 ├── package.json                      # Dependencies
 └── README.md                         # This file
-\`\`\`
+```
 
 ## Key Features Implementation
 
