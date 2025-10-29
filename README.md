@@ -40,7 +40,7 @@ Before you begin, ensure you have the following:
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/AkshayPise1112/the-indian-app-guy.git
 cd email-classifier
 ```
 
